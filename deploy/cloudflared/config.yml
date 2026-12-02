@@ -1,0 +1,14 @@
+# cloudflared named-tunnel configuration (host-side)
+#
+# Replace <TUNNEL_ID> with the id printed by `cloudflared tunnel create goal-counter`,
+# and set the hostname to the public hostname you want to route to the app.
+
+tunnel: <TUNNEL_ID>
+credentials-file: /etc/cloudflared/<TUNNEL_ID>.json
+
+ingress:
+  # Route the public hostname to the app's NodePort on the cluster node.
+  # For k3s/microk8s `localhost` works; for minikube use `http://<minikube-ip>:30080`.
+  - hostname: goal-counter.example.com
+    service: http://localhost:30080
+  - service: http_status:404

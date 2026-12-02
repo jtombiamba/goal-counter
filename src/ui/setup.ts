@@ -17,7 +17,7 @@ export async function renderSetup(): Promise<HTMLElement> {
   const el = h(`
     <div class="screen">
       <div class="topbar">
-        <button class="btn btn-back" id="back">←</button>
+        <button class="btn btn-back" id="back">← Back</button>
         <h1>New Game</h1>
       </div>
       <p class="muted">Pick 5 starters and up to 2 substitutes per team.</p>

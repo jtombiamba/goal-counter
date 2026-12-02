@@ -86,6 +86,9 @@ Cross-Origin-Embedder-Policy: require-corp
 > GitHub Pages does not allow custom headers, so OPFS persistence will not work
 > there. Use Cloudflare Pages or Netlify instead.
 
+For Kubernetes + Cloudflare Tunnel deployment (Docker image built by CI, Helm
+chart, host-side cloudflared), see [`deploy/README.md`](deploy/README.md).
+
 ## Notes
 
 - Data is stored per-device in OPFS. Sharing the URL shares the app, not the

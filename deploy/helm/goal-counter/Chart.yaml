@@ -1,0 +1,6 @@
+apiVersion: v2
+name: goal-counter
+description: A 5v5 football score tracker PWA (offline-first, SQLite via OPFS)
+type: application
+version: 0.1.0
+appVersion: "latest"

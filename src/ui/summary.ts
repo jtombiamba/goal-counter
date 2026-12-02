@@ -20,7 +20,7 @@ export async function renderSummary(id: number): Promise<HTMLElement> {
   const el = h(`
     <div class="screen">
       <div class="topbar">
-        <button class="btn btn-back" id="back">←</button>
+        <button class="btn btn-back" id="back">← Back</button>
         <h1>Summary</h1>
       </div>
       <div class="final-score">

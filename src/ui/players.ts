@@ -7,7 +7,7 @@ export async function renderPlayers(): Promise<HTMLElement> {
   const el = h(`
     <div class="screen">
       <div class="topbar">
-        <button class="btn btn-back" id="back">←</button>
+        <button class="btn btn-back" id="back">← Back</button>
         <h1>Players</h1>
       </div>
       <form id="add-form" class="add-form">
